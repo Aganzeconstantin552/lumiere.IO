@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lire Plus & En Savoir Plus - Université Lumière</title>
+  <link rel="stylesheet" href="assets/bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/theme/css/style.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-light bg-light">
+    <div class="container">
+      <a class="navbar-brand" href="#">Université Lumière</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
+          <li class="nav-item"><a class="nav-link" href="#lireplus-section">Lire Plus</a></li>
+          <li class="nav-item"><a class="nav-link" href="#ensavoirplus-section">En Savoir Plus</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="text-white text-center py-5" style="background: linear-gradient(90deg, #3a6186 0%, #89253e 100%); position:relative;">
+    <img src="assets/images/campus_ambiance.jpg" alt="Campus Université Lumière" style="max-width: 1200px; width:100%; height:300px; object-fit:cover; border-radius: 20px; box-shadow:0 4px 16px rgba(0,0,0,0.2); margin-bottom: 2rem;">
+    <div style="position:absolute;top:0;left:0;width:100%;height:100%;background:rgba(58,97,134,0.3);border-radius:20px;"></div>
+    <div style="position:relative;z-index:2;">
+      <h1 style="font-weight:800;letter-spacing:2px;">Bienvenue à l'Université Lumière</h1>
+      <p style="font-size:1.3rem;">Découvrez notre université, nos valeurs, nos programmes et la vie étudiante !</p>
+    </div>
+  </header>
+
+  <section class="container py-5" id="lireplus-section">
+    <div class="row justify-content-center">
+      <div class="col-md-8">
+        <div class="card shadow-lg border-0 p-4 mb-4" style="border-radius: 18px;">
+          <div class="text-center">
+            <img src="assets/images/ceremonie_remise_diplomes.jpg" alt="Remise de diplômes" style="width:120px;height:120px;object-fit:cover;border-radius:50%;margin-bottom:1rem;box-shadow:0 2px 8px rgba(0,0,0,0.1);">
+            <h2 class="mb-3">À propos de nous</h2>
+            <p>Notre université est un lieu d'excellence académique, d'innovation et d'ouverture internationale. Nous formons les leaders de demain grâce à des programmes adaptés et un accompagnement personnalisé.</p>
+            <button class="btn btn-primary mx-2 rounded-pill px-4 py-2" data-bs-toggle="modal" data-bs-target="#modalLirePlus"><i class="bi bi-book"></i> Lire plus</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="container py-5 bg-light" id="ensavoirplus-section">
+    <div class="row justify-content-center">
+      <div class="col-md-8">
+        <div class="card shadow-lg border-0 p-4 mb-4" style="border-radius: 18px;">
+          <div class="text-center">
+            <img src="assets/images/salle_informatique.jpg" alt="Salle informatique" style="width:120px;height:120px;object-fit:cover;border-radius:50%;margin-bottom:1rem;box-shadow:0 2px 8px rgba(0,0,0,0.1);">
+            <h2 class="mb-3">Nos Programmes & Infrastructures</h2>
+            <p>Des formations variées, des laboratoires modernes, une bibliothèque numérique, et une vie associative riche vous attendent à l'Université Lumière.</p>
+            <button class="btn btn-secondary mx-2 rounded-pill px-4 py-2" data-bs-toggle="modal" data-bs-target="#modalEnSavoirPlus"><i class="bi bi-info-circle"></i> En savoir plus</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Modal Lire Plus -->
+  <div class="modal fade" id="modalLirePlus" tabindex="-1" aria-labelledby="modalLirePlusLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+      <div class="modal-content">
+        <div class="modal-header bg-primary text-white">
+          <h5 class="modal-title d-flex align-items-center gap-2" id="modalLirePlusLabel"><i class="bi bi-book-half"></i> Lire plus sur l'Université Lumière</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fermer"></button>
+        </div>
+        <div class="modal-body">
+          <div class="row align-items-center mb-4">
+            <div class="col-md-4 text-center mb-3 mb-md-0">
+              <img src="assets/images/ceremonie_remise_diplomes.jpg" alt="Remise de diplômes" class="img-fluid rounded shadow" style="max-height:180px;object-fit:cover;">
+            </div>
+            <div class="col-md-8">
+              <h4 class="mb-2"><i class="bi bi-award-fill text-warning"></i> Nos Valeurs</h4>
+              <ul class="list-unstyled mb-3">
+                <li class="mb-2"><i class="bi bi-mortarboard-fill text-primary"></i> <strong>Excellence académique :</strong> Un enseignement de qualité assuré par des professeurs expérimentés.</li>
+                <li class="mb-2"><i class="bi bi-lightbulb-fill text-info"></i> <strong>Innovation :</strong> Des programmes adaptés aux besoins du marché et aux évolutions technologiques.</li>
+                <li class="mb-2"><i class="bi bi-globe2 text-success"></i> <strong>Ouverture internationale :</strong> Partenariats avec des universités à travers le monde.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="row align-items-center">
+            <div class="col-md-4 text-center mb-3 mb-md-0">
+              <img src="assets/images/clubs.jpg" alt="Vie associative" class="img-fluid rounded shadow" style="max-height:180px;object-fit:cover;">
+            </div>
+            <div class="col-md-8">
+              <h4 class="mb-2"><i class="bi bi-people-fill text-secondary"></i> Vie Étudiante</h4>
+              <p>Clubs, associations, événements culturels et sportifs rythment la vie sur le campus, favorisant l'épanouissement personnel et professionnel de chaque étudiant.</p>
+            </div>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary rounded-pill px-4" data-bs-dismiss="modal">Fermer</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal En Savoir Plus -->
+  <div class="modal fade" id="modalEnSavoirPlus" tabindex="-1" aria-labelledby="modalEnSavoirPlusLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+      <div class="modal-content">
+        <div class="modal-header bg-secondary text-white">
+          <h5 class="modal-title d-flex align-items-center gap-2" id="modalEnSavoirPlusLabel"><i class="bi bi-info-circle-fill"></i> En savoir plus</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fermer"></button>
+        </div>
+        <div class="modal-body">
+          <div class="row align-items-center mb-4">
+            <div class="col-md-4 text-center mb-3 mb-md-0">
+              <img src="assets/images/salle_informatique.jpg" alt="Salle informatique" class="img-fluid rounded shadow" style="max-height:180px;object-fit:cover;">
+            </div>
+            <div class="col-md-8">
+              <h4 class="mb-2"><i class="bi bi-journal-bookmark-fill text-primary"></i> Programmes et Formations</h4>
+              <p>Nous proposons des formations en sciences, technologies, gestion, droit et lettres. Nos cursus sont conçus pour répondre aux exigences du monde professionnel.</p>
+            </div>
+          </div>
+          <div class="row align-items-center mb-4">
+            <div class="col-md-4 text-center mb-3 mb-md-0">
+              <img src="assets/images/campus_ambiance.jpg" alt="Campus moderne" class="img-fluid rounded shadow" style="max-height:180px;object-fit:cover;">
+            </div>
+            <div class="col-md-8">
+              <h4 class="mb-2"><i class="bi bi-building text-info"></i> Infrastructures Modernes</h4>
+              <ul class="list-unstyled mb-0">
+                <li class="mb-2"><i class="bi bi-book-half text-warning"></i> Bibliothèque numérique et physique</li>
+                <li class="mb-2"><i class="bi bi-pc-display-horizontal text-success"></i> Salles informatiques équipées</li>
+                <li class="mb-2"><i class="bi bi-flask text-danger"></i> Laboratoires de recherche</li>
+                <li class="mb-2"><i class="bi bi-cup-straw text-secondary"></i> Espaces de détente et restauration</li>
+              </ul>
+            </div>
+          </div>
+          <div class="row align-items-center">
+            <div class="col-md-4 text-center mb-3 mb-md-0">
+              <img src="assets/images/etudiants_a_la_bibliotheque.jpg" alt="Accompagnement étudiants" class="img-fluid rounded shadow" style="max-height:180px;object-fit:cover;">
+            </div>
+            <div class="col-md-8">
+              <h4 class="mb-2"><i class="bi bi-person-hearts text-danger"></i> Accompagnement & Orientation</h4>
+              <p>Un service d'orientation et d'accompagnement est disponible pour guider les étudiants tout au long de leur parcours.</p>
+            </div>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary rounded-pill px-4" data-bs-dismiss="modal">Fermer</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="bg-dark text-white text-center py-4 mt-5" style="letter-spacing:1px;">
+    <div class="container">
+      <img src="assets/images/logo.jpg" alt="Logo Université Lumière" style="height:48px;width:auto;margin-bottom:10px;border-radius:8px;">
+      <div>© 2025 Université Lumière de Goma. Tous droits réservés.</div>
+    </div>
+  </footer>
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+  <script src="assets/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script>
+    // Fonction pour ouvrir la bonne modal selon l'URL
+    document.addEventListener('DOMContentLoaded', function() {
+      const params = new URLSearchParams(window.location.search);
+      if (params.has('modal')) {
+        const modal = params.get('modal');
+        if (modal === 'lireplus') {
+          var lirePlusModal = new bootstrap.Modal(document.getElementById('modalLirePlus'));
+          lirePlusModal.show();
+        } else if (modal === 'ensavoirplus') {
+          var enSavoirPlusModal = new bootstrap.Modal(document.getElementById('modalEnSavoirPlus'));
+          enSavoirPlusModal.show();
+        }
+      }
+    });
+  </script>
+</body>
+</html>
